@@ -44,7 +44,7 @@ These documents explain how the community works overall:
 
 ## CG and WG meeting agendas and notes
 
-<details>
+<details open>
 <summary>2027</summary>
 
    * [WG January 6th video call](main/2027/WG-2027-01-06.md)
