@@ -45,6 +45,49 @@ These documents explain how the community works overall:
 ## CG and WG meeting agendas and notes
 
 <details open>
+<summary>2027</summary>
+
+   * [WG January 6th video call](main/2027/WG-2027-01-06.md)
+   * [CG January 12th video call](main/2027/CG-2027-01-12.md)
+   * [CG January 26th video call](main/2027/CG-2027-01-26.md)
+   * [WG February 3rd video call](main/2027/WG-2027-02-03.md)
+   * [CG February 9th video call](main/2027/CG-2027-02-09.md)
+   * [CG February 23rd video call](main/2027/CG-2027-02-23.md)
+   * [WG March 3rd video call](main/2027/WG-2027-03-03.md)
+   * [CG March 9th video call](main/2027/CG-2027-03-09.md)
+   * [CG March 23rd video call](main/2027/CG-2027-03-23.md)
+   * [WG March 31st video call](main/2027/WG-2027-03-31.md)
+   * [CG April 6th video call](main/2027/CG-2027-04-06.md)
+   * [CG April 20th video call](main/2027/CG-2027-04-20.md)
+   * [WG April 28th video call](main/2027/WG-2027-04-28.md)
+   * [CG May 4th video call](main/2027/CG-2027-05-04.md)
+   * [CG May 18th video call](main/2027/CG-2027-05-18.md)
+   * [WG May 26th video call](main/2027/WG-2027-05-26.md)
+   * [CG June 1st video call](main/2027/CG-2027-06-01.md)
+   * [CG June 15th video call](main/2027/CG-2027-06-15.md)
+   * [WG June 23rd video call](main/2027/WG-2027-06-23.md)
+   * [CG June 29th video call](main/2027/CG-2027-06-29.md)
+   * [CG July 13th video call](main/2027/CG-2027-07-13.md)
+   * [WG July 21st video call](main/2027/WG-2027-07-21.md)
+   * [CG July 27th video call](main/2027/CG-2027-07-27.md)
+   * [CG August 10th video call](main/2027/CG-2027-08-10.md)
+   * [WG August 18th video call](main/2027/WG-2027-08-18.md)
+   * [CG August 24th video call](main/2027/CG-2027-08-24.md)
+   * [CG September 7th video call](main/2027/CG-2027-09-07.md)
+   * [WG September 15th video call](main/2027/WG-2027-09-15.md)
+   * [CG September 21st video call](main/2027/CG-2027-09-21.md)
+   * [CG October 5th video call](main/2027/CG-2027-10-05.md)
+   * [WG October 13th video call](main/2027/WG-2027-10-13.md)
+   * [CG October 19th video call](main/2027/CG-2027-10-19.md)
+   * [CG November 2nd video call](main/2027/CG-2027-11-02.md)
+   * [WG November 10th video call](main/2027/WG-2027-11-10.md)
+   * [CG November 16th video call](main/2027/CG-2027-11-16.md)
+   * [CG November 30th video call](main/2027/CG-2027-11-30.md)
+   * [WG December 8th video call](main/2027/WG-2027-12-08.md)
+   * [CG December 14th video call](main/2027/CG-2027-12-14.md)
+</details>
+
+<details open>
 <summary>2026</summary>
 
    * [CG January 13th video call](main/2026/CG-2026-01-13.md)
