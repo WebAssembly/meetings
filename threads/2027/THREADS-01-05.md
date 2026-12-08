@@ -20,6 +20,7 @@ No installation is required.
 1. Opening, welcome and roll call
 1. Adoption of the agenda
 1. Proposals and discussion
+  1. Discussion: Atomics.waitAsync for GC objects ([#122](https://github.com/WebAssembly/shared-everything-threads/issues/122)), Thomas Lively, 30 minutes
 1. Closure
 
 ## Meeting Notes
